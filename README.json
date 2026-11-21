@@ -795,10 +795,10 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-09-27T07:00:56Z",
-                "open_issues": 814,
+                "open_issues": 816,
                 "owner": "pygments",
                 "repo": "pygments",
-                "stars": 2224,
+                "stars": 2225,
                 "topics": [
                   "python",
                   "syntax-highlighting"
@@ -900,7 +900,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-20T23:01:57.401Z",
+    "last_updated": "2026-11-21T22:08:26.088Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome things for development on Waves blockchain.",
