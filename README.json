@@ -17,7 +17,7 @@
                 "id": 56426975,
                 "language": "Scala",
                 "license": "MIT",
-                "last_commit": "2026-11-20T11:07:30Z",
+                "last_commit": "2026-11-22T07:59:17Z",
                 "open_issues": 5,
                 "owner": "wavesplatform",
                 "repo": "Waves",
@@ -795,7 +795,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-09-27T07:00:56Z",
-                "open_issues": 816,
+                "open_issues": 817,
                 "owner": "pygments",
                 "repo": "pygments",
                 "stars": 2225,
@@ -900,7 +900,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T22:08:26.088Z",
+    "last_updated": "2026-11-22T22:24:39.494Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome things for development on Waves blockchain.",
