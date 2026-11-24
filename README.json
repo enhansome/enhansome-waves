@@ -43,8 +43,8 @@
                 "id": 151067423,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-20T12:04:56Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-24T00:33:13Z",
+                "open_issues": 30,
                 "owner": "wavesplatform",
                 "repo": "gowaves",
                 "stars": 248,
@@ -733,8 +733,8 @@
                 "id": 151067423,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-20T12:04:56Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-24T00:33:13Z",
+                "open_issues": 30,
                 "owner": "wavesplatform",
                 "repo": "gowaves",
                 "stars": 248,
@@ -795,10 +795,10 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-09-27T07:00:56Z",
-                "open_issues": 817,
+                "open_issues": 819,
                 "owner": "pygments",
                 "repo": "pygments",
-                "stars": 2225,
+                "stars": 2226,
                 "topics": [
                   "python",
                   "syntax-highlighting"
@@ -900,7 +900,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T22:24:39.494Z",
+    "last_updated": "2026-11-24T03:16:00.703Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome things for development on Waves blockchain.",
