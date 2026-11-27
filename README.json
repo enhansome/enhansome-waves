@@ -17,7 +17,7 @@
                 "id": 56426975,
                 "language": "Scala",
                 "license": "MIT",
-                "last_commit": "2026-11-25T15:35:01Z",
+                "last_commit": "2026-11-26T12:43:09Z",
                 "open_issues": 8,
                 "owner": "wavesplatform",
                 "repo": "Waves",
@@ -43,7 +43,7 @@
                 "id": 151067423,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-25T08:09:30Z",
+                "last_commit": "2026-11-26T06:01:12Z",
                 "open_issues": 27,
                 "owner": "wavesplatform",
                 "repo": "gowaves",
@@ -88,7 +88,7 @@
                 "open_issues": 12,
                 "owner": "wavesplatform",
                 "repo": "ride-examples",
-                "stars": 31,
+                "stars": 30,
                 "topics": [
                   "dapp",
                   "dapp-example",
@@ -374,7 +374,7 @@
                     "open_issues": 8,
                     "owner": "wavesplatform",
                     "repo": "waves-transactions",
-                    "stars": 30,
+                    "stars": 29,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:56:30.717Z"
@@ -733,7 +733,7 @@
                 "id": 151067423,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-25T08:09:30Z",
+                "last_commit": "2026-11-26T06:01:12Z",
                 "open_issues": 27,
                 "owner": "wavesplatform",
                 "repo": "gowaves",
@@ -795,7 +795,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-09-27T07:00:56Z",
-                "open_issues": 822,
+                "open_issues": 824,
                 "owner": "pygments",
                 "repo": "pygments",
                 "stars": 2226,
@@ -900,7 +900,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T00:56:33.411Z",
+    "last_updated": "2026-11-27T00:59:09.394Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome things for development on Waves blockchain.",
