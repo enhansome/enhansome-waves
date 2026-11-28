@@ -21,7 +21,7 @@
                 "open_issues": 8,
                 "owner": "wavesplatform",
                 "repo": "Waves",
-                "stars": 1163,
+                "stars": 1162,
                 "topics": [
                   "blockchain",
                   "cryptography",
@@ -114,7 +114,7 @@
                 "open_issues": 6,
                 "owner": "msmolyakov",
                 "repo": "paddle",
-                "stars": 15,
+                "stars": 14,
                 "topics": [
                   "blockchain",
                   "dapps",
@@ -795,7 +795,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-09-27T07:00:56Z",
-                "open_issues": 825,
+                "open_issues": 828,
                 "owner": "pygments",
                 "repo": "pygments",
                 "stars": 2226,
@@ -900,7 +900,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:28:47.756Z",
+    "last_updated": "2026-11-28T22:43:31.821Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome things for development on Waves blockchain.",

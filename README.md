@@ -97,7 +97,7 @@ This list is a collection of useful resources to create decentralized applicatio
 
 ### Other
 
-* [Node](https://github.com/wavesplatform/Waves) ⭐ 1,163 | 🐛 8 | 🌐 Scala | 📅 2026-11-26 - Waves Node repository on GitHub.
+* [Node](https://github.com/wavesplatform/Waves) ⭐ 1,162 | 🐛 8 | 🌐 Scala | 📅 2026-11-26 - Waves Node repository on GitHub.
 * [Go Node](https://github.com/wavesplatform/gowaves) ⭐ 248 | 🐛 27 | 🌐 Go | 📅 2026-11-27 - Go libraries and tools for Waves blockchain, alternative implementation of Node (work in progress).
 * [WavesLabs](https://waveslabs.com/) - An initiative to support talented developers and promising startups focused on building the decentralised technologies that will form the backbone to Web 3.0.
 * [GRPC Server](https://grpc.wavesnodes.com:6870) - Public GRPC interface for Mainnet.
@@ -137,7 +137,7 @@ Stagenet is unstable network to test release candidates of the official Waves pr
 ### The Ride programming language
 
 * [ride-examples](https://github.com/wavesplatform/ride-examples) ⭐ 30 | 🐛 12 | 🌐 Scala | 📅 2021-07-06 - Examples of scripts for accounts and assets using Ride.
-* [Paddle](https://github.com/msmolyakov/paddle) ⭐ 15 | 🐛 6 | 🌐 Java | 📅 2026-01-26 - Java library to write tests for your dApps and other smart contracts.
+* [Paddle](https://github.com/msmolyakov/paddle) ⭐ 14 | 🐛 6 | 🌐 Java | 📅 2026-01-26 - Java library to write tests for your dApps and other smart contracts.
 * [surfboard](https://github.com/wavesplatform/Surfboard) ⭐ 10 | 🐛 16 | 🌐 TypeScript | 📅 2023-03-03 - CLI to work with the Ride language and testing.
 * [vim-ride](https://github.com/rosmanov/vim-ride) ⭐ 5 | 🐛 0 | 🌐 Vim script | 📅 2019-07-27 - Vim plugin for Ride syntax highlighting.
 * [Waves IDE](https://waves-ide.com/) - Online IDE to create smart contracts on Ride.
@@ -201,7 +201,7 @@ Stagenet is unstable network to test release candidates of the official Waves pr
 
 ### Other tools
 
-* [Ride for Pygments](https://github.com/pygments/pygments/blob/master/pygments/lexers/ride.py) ⭐ 2,226 | 🐛 825 | 🌐 Python | 📅 2026-09-27 - The [Pygments](https://github.com/pygments/pygments) ⭐ 2,226 | 🐛 825 | 🌐 Python | 📅 2026-09-27 highlighter oficially supports the Ride out of the box.
+* [Ride for Pygments](https://github.com/pygments/pygments/blob/master/pygments/lexers/ride.py) ⭐ 2,226 | 🐛 828 | 🌐 Python | 📅 2026-09-27 - The [Pygments](https://github.com/pygments/pygments) ⭐ 2,226 | 🐛 828 | 🌐 Python | 📅 2026-09-27 highlighter oficially supports the Ride out of the box.
 * [sh-Ride-brush](https://github.com/msmolyakov/sh-Ride-brush) ⭐ 1 | 🐛 2 | 🌐 HTML | 📅 2021-11-03 - SyntaxHighlighter brush for the Ride language.
 
 ## Built on Waves
